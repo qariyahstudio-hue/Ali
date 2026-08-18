@@ -1,0 +1,8 @@
+{
+  "name": "Chimp Studio - AI Viral Reel Engine",
+  "description": "An automated AI video production suite and YouTube automation system that generates viral scripts, renders HD reels, and publishes directly to YouTube with smart metadata and scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
